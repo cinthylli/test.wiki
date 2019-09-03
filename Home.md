@@ -9,4 +9,5 @@ https://medium.com/@sergiodxa/buenas-pr%C3%A1cticas-del-desarrollo-frontend-40f4
 
 ## Estos son los lineamientos para trabajar como administrador de BD
 https://adrianalonso.es/desarrollo-web/estrategias-de-modelado-en-mongodb/
+http://community.thedigitalgarage.io/mongodb-buenas-practicas/
 
